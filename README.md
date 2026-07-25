@@ -1,8 +1,3 @@
-<!-- ============================================================
-     NORD — id 08
-     Placeholder snapandres2012 gets substituted at deploy time.
-     ============================================================ -->
-
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=cylinder&color=0:5e81ac,50:88c0d0,100:eceff4&height=270&section=header&text=snapandres2012&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=Arctic-cold,+deliberate+code&descSize=18&descColor=ffffff99&descAlignY=52"/>
